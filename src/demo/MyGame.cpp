@@ -14,25 +14,25 @@ MyGame::MyGame() : AbstractGame(), score(0), lives(3), numKeys(5), gameWon(false
 }
 
 MyGame::~MyGame() {
-
+	
 }
 
 void MyGame::handleKeyEvents() {
 	int speed = 3;
 
-	if (eventSystem->isPressed(Key::W)) {
+	if (input->isKeyHeld(SDL_SCANCODE_W)) {
 		velocity.y = -speed;
 	}
 
-	if (eventSystem->isPressed(Key::S)) {
+	if (input->isKeyHeld(SDL_SCANCODE_S)) {
 		velocity.y = speed;
 	}
 
-	if (eventSystem->isPressed(Key::A)) {
+	if (input->isKeyHeld(SDL_SCANCODE_A)) {
 		velocity.x = -speed;
 	}
 
-	if (eventSystem->isPressed(Key::D)) {
+	if (input->isKeyHeld(SDL_SCANCODE_D)) {
 		velocity.x = speed;
 	}
 }

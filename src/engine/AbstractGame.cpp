@@ -8,7 +8,7 @@ AbstractGame::AbstractGame() : running(true), paused(false), gameTime(0.0) {
 	sfx = engine->getAudioEngine();
 	eventSystem = engine->getEventEngine();
 	physics = engine->getPhysicsEngine();
-    mySystem = engine->getMyEngineSystem();
+    input = engine->getMyEngineSystem();
 }
 
 AbstractGame::~AbstractGame() {
@@ -23,7 +23,7 @@ AbstractGame::~AbstractGame() {
 	sfx.reset();
 	eventSystem.reset();
 	physics.reset();
-	mySystem.reset();
+	input.reset();
 
 	// kill engine
 	XCube2Engine::quit();
@@ -51,7 +51,10 @@ int AbstractGame::runMainLoop() {
 		handleKeyEvents();
 		handleMouseEvents();
 
-		if (!paused) {
+		input->updateKeys();
+
+		if (!paused) 
+		{
 			update();
 			updatePhysics();
 

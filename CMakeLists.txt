@@ -39,7 +39,7 @@ else()
     find_package(SDL3 REQUIRED CONFIG)
     find_package(SDL3_image REQUIRED CONFIG)
     find_package(SDL3_mixer REQUIRED CONFIG)
-    # find_package(SDL3_ttf REQUIRED CONFIG)
+    find_package(SDL3_ttf REQUIRED CONFIG)
 endif()
 
 # load user source and header files

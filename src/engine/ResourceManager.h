@@ -8,7 +8,18 @@
 #include "GraphicsEngine.h"
 #include "AudioEngine.h"
 #include <SDL3_mixer/SDL_mixer.h>
-#include <SDL3/SDL_ttf.h>   // For TTF_Font
+
+#if defined(_WIN32)
+	#include <SDL3/SDL_ttf.h>   // For TTF_Font
+
+#elif defined(__linux__)
+	#include <SDL3_ttf/SDL_ttf.h>
+
+#else
+	#error "Unsupported Operating System"
+
+#endif
+
 #include <SDL3/SDL.h> // For SDL_Texture, SDL_Surface, SDL_Color
 
 class ResourceManager {

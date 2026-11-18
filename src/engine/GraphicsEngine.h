@@ -6,9 +6,29 @@
 #include <iostream>
 
 #include <SDL3/SDL.h>
-#include <SDL3/SDL_image.h>
-#include <SDL3/SDL_ttf.h>
-//#include <SDL3_ttf/SDL_ttf.h>
+
+#if defined(_WIN32)
+	#include <SDL3/SDL_image.h>  // For TTF_Font
+
+#elif defined(__linux__)
+	#include <SDL3_image/SDL_image.h>
+
+#else
+	#error "Unsupported Operating System"
+
+#endif
+
+
+#if defined(_WIN32)
+	#include <SDL3/SDL_ttf.h>   // For TTF_Font
+
+#elif defined(__linux__)
+	#include <SDL3_ttf/SDL_ttf.h>
+
+#else
+	#error "Unsupported Operating System"
+
+#endif
 
 #include "EngineCommon.h"
 #include "GameMath.h"

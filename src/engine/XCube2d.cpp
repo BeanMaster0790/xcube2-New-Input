@@ -79,7 +79,7 @@ XCube2Engine::XCube2Engine() {
 
 	physicsInstance = std::shared_ptr<PhysicsEngine>(new PhysicsEngine());
 
-    myEngineSystemInstance = std::shared_ptr<MyEngineSystem>(new MyEngineSystem());
+    myEngineSystemInstance = std::shared_ptr<InputManager>(new InputManager());
 
 #ifdef __DEBUG
     debug("MyEngineSystem() successful");
