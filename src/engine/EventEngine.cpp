@@ -4,7 +4,7 @@
 //EventEngine::EventEngine() : running(true), window(nullptr) {
 EventEngine::EventEngine() : running(true), event(), window(nullptr) {
 	for (int i = 0; i < Key::LAST; ++i) {
-		keys[i] = false;
+		Keys[i] = false;
 	}
 
 	buttons[Mouse::BTN_LEFT] = false;
@@ -20,7 +20,7 @@ void EventEngine::pollEvents() {
 		}
 
 		if (event.type == SDL_EVENT_QUIT) {
-			keys[QUIT] = true;
+			Keys[QUIT] = true;
 		}
 
 		/*buttons[Mouse::BTN_LEFT]  = (SDL_GetMouseState(nullptr, nullptr) & SDL_BUTTON_LMASK) != 0;
@@ -64,14 +64,14 @@ void EventEngine::updateKeys(const SDL_Keycode key, bool keyDown) {
 		case SDLK_ESCAPE:	index = Key::ESC; break;
 		case SDLK_SPACE:	index = Key::SPACE; break;
 		default:
-			return;	// we don't care about other keys, at least now
+			return;	// we don't care about other Keys, at least now
 	}
 
-	keys[index] = keyDown;
+	Keys[index] = keyDown;
 }
 
 void EventEngine::setPressed(Key key) {
-    keys[key] = true;
+    Keys[key] = true;
 }
 
 void EventEngine::setPressed(Mouse btn) {
@@ -79,7 +79,7 @@ void EventEngine::setPressed(Mouse btn) {
 }
 
 bool EventEngine::isPressed(Key key) {
-	return keys[key];
+	return Keys[key];
 }
 
 bool EventEngine::isPressed(Mouse btn) {

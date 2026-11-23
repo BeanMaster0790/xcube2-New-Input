@@ -24,6 +24,8 @@ class MyGame : public AbstractGame {
 		void update();
 		void render();
 		void renderUI();
+
+		KeyBindingCategory* playerMovement;
 	public:
         MyGame();
 		~MyGame();

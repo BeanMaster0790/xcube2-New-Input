@@ -11,31 +11,56 @@ MyGame::MyGame() : AbstractGame(), score(0), lives(3), numKeys(5), gameWon(false
         k->pos = Point2(getRandom(0, 750), getRandom(0, 550));
         gameKeys.push_back(k);
     }
+
+	playerMovement = &input->getKeyBindingCategories("PlayerMovement");
 }
 
 MyGame::~MyGame() {
 	
 }
 
-void MyGame::handleKeyEvents() {
+void MyGame::handleKeyEvents() 
+{
 	int speed = 3;
 
-	if (input->isKeyHeld(SDL_SCANCODE_W)) {
+	if ((*playerMovement)["MoveUp"].isHeld()) 
+	{
 		velocity.y = -speed;
 	}
 
-	if (input->isKeyHeld(SDL_SCANCODE_S)) {
+	if ((*playerMovement)["MoveDown"].isHeld()) {
 		velocity.y = speed;
 	}
 
-	if (input->isKeyHeld(SDL_SCANCODE_A)) {
+	if ((*playerMovement)["MoveLeft"].isHeld()) {
 		velocity.x = -speed;
 	}
 
-	if (input->isKeyHeld(SDL_SCANCODE_D)) {
+	if ((*playerMovement)["MoveRight"].isHeld()) 
+	{
 		velocity.x = speed;
 	}
 }
+
+// void MyGame::handleKeyEvents() {
+// 	int speed = 3;
+
+// 	if (eventSystem->isPressed(Key::W)) {
+// 		velocity.y = -speed;
+// 	}
+
+// 	if (eventSystem->isPressed(Key::S)) {
+// 		velocity.y = speed;
+// 	}
+
+// 	if (eventSystem->isPressed(Key::A)) {
+// 		velocity.x = -speed;
+// 	}
+
+// 	if (eventSystem->isPressed(Key::D)) {
+// 		velocity.x = speed;
+// 	}
+// }
 
 void MyGame::update() {
 	box.x += velocity.x;

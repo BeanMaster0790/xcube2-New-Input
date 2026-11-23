@@ -22,7 +22,7 @@ class EventEngine {
 	private:
 		bool running;
 		SDL_Event event;
-		bool keys[Key::LAST];
+		bool Keys[Key::LAST];
 		bool buttons[Mouse::BTN_LAST];
 		SDL_Window* window;	// set via setWindow() by XCube2Engine after GraphicsEngine is created
 
