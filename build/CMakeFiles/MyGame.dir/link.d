@@ -18,7 +18,7 @@ MyGame: \
   /usr/lib64/libSDL3_image.so.0.4.8 \
   /usr/lib64/libSDL3_mixer.so.0.2.4 \
   /usr/lib64/libSDL3_ttf.so.0.2.2 \
-  /usr/lib64/libSDL3.so.0.4.18 \
+  /usr/lib64/libSDL3.so.0.4.20 \
   /usr/lib/gcc/x86_64-redhat-linux/16/libstdc++.so \
   /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/libm.so \
   /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/libm.so \
@@ -133,7 +133,7 @@ CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o:
 
 /usr/lib64/libSDL3_ttf.so.0.2.2:
 
-/usr/lib64/libSDL3.so.0.4.18:
+/usr/lib64/libSDL3.so.0.4.20:
 
 /usr/lib/gcc/x86_64-redhat-linux/16/libstdc++.so:
 

@@ -26,6 +26,10 @@ public:
     bool wasKeyPressed(SDL_Scancode key);
     bool wasKeyRelased(SDL_Scancode key);
 
+    bool updateKeyBinding(const std::string &catName, const std::string &bindName, const std::string comboString, int index);
+
+    void SaveChangesToFile();
+
     KeyBindingCategory& getKeyBindingCategories(const std::string& catName);
 
     void updateKeys();

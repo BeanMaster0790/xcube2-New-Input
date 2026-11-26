@@ -56,10 +56,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input
+CMAKE_SOURCE_DIR = /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build
+CMAKE_BINARY_DIR = /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/MyGame.dir/depend.make
@@ -76,186 +76,186 @@ CMakeFiles/MyGame.dir/codegen:
 .PHONY : CMakeFiles/MyGame.dir/codegen
 
 CMakeFiles/MyGame.dir/src/demo/Main.cpp.o: CMakeFiles/MyGame.dir/flags.make
-CMakeFiles/MyGame.dir/src/demo/Main.cpp.o: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/Main.cpp
+CMakeFiles/MyGame.dir/src/demo/Main.cpp.o: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/Main.cpp
 CMakeFiles/MyGame.dir/src/demo/Main.cpp.o: CMakeFiles/MyGame.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/MyGame.dir/src/demo/Main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/demo/Main.cpp.o -MF CMakeFiles/MyGame.dir/src/demo/Main.cpp.o.d -o CMakeFiles/MyGame.dir/src/demo/Main.cpp.o -c /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/Main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/MyGame.dir/src/demo/Main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/demo/Main.cpp.o -MF CMakeFiles/MyGame.dir/src/demo/Main.cpp.o.d -o CMakeFiles/MyGame.dir/src/demo/Main.cpp.o -c /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/Main.cpp
 
 CMakeFiles/MyGame.dir/src/demo/Main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyGame.dir/src/demo/Main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/Main.cpp > CMakeFiles/MyGame.dir/src/demo/Main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/Main.cpp > CMakeFiles/MyGame.dir/src/demo/Main.cpp.i
 
 CMakeFiles/MyGame.dir/src/demo/Main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyGame.dir/src/demo/Main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/Main.cpp -o CMakeFiles/MyGame.dir/src/demo/Main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/Main.cpp -o CMakeFiles/MyGame.dir/src/demo/Main.cpp.s
 
 CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.o: CMakeFiles/MyGame.dir/flags.make
-CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.o: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/MyGame.cpp
+CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.o: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/MyGame.cpp
 CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.o: CMakeFiles/MyGame.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.o -MF CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.o.d -o CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.o -c /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/MyGame.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.o -MF CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.o.d -o CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.o -c /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/MyGame.cpp
 
 CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/MyGame.cpp > CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/MyGame.cpp > CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.i
 
 CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/MyGame.cpp -o CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/demo/MyGame.cpp -o CMakeFiles/MyGame.dir/src/demo/MyGame.cpp.s
 
 CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.o: CMakeFiles/MyGame.dir/flags.make
-CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.o: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AbstractGame.cpp
+CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.o: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AbstractGame.cpp
 CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.o: CMakeFiles/MyGame.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.o -c /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AbstractGame.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.o -c /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AbstractGame.cpp
 
 CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AbstractGame.cpp > CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AbstractGame.cpp > CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.i
 
 CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AbstractGame.cpp -o CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AbstractGame.cpp -o CMakeFiles/MyGame.dir/src/engine/AbstractGame.cpp.s
 
 CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.o: CMakeFiles/MyGame.dir/flags.make
-CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.o: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AudioEngine.cpp
+CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.o: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AudioEngine.cpp
 CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.o: CMakeFiles/MyGame.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.o -c /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AudioEngine.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.o -c /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AudioEngine.cpp
 
 CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AudioEngine.cpp > CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AudioEngine.cpp > CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.i
 
 CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AudioEngine.cpp -o CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/AudioEngine.cpp -o CMakeFiles/MyGame.dir/src/engine/AudioEngine.cpp.s
 
 CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.o: CMakeFiles/MyGame.dir/flags.make
-CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.o: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/EventEngine.cpp
+CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.o: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/EventEngine.cpp
 CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.o: CMakeFiles/MyGame.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.o -c /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/EventEngine.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.o -c /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/EventEngine.cpp
 
 CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/EventEngine.cpp > CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/EventEngine.cpp > CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.i
 
 CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/EventEngine.cpp -o CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/EventEngine.cpp -o CMakeFiles/MyGame.dir/src/engine/EventEngine.cpp.s
 
 CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.o: CMakeFiles/MyGame.dir/flags.make
-CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.o: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/GraphicsEngine.cpp
+CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.o: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/GraphicsEngine.cpp
 CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.o: CMakeFiles/MyGame.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.o -c /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/GraphicsEngine.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.o -c /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/GraphicsEngine.cpp
 
 CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/GraphicsEngine.cpp > CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/GraphicsEngine.cpp > CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.i
 
 CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/GraphicsEngine.cpp -o CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/GraphicsEngine.cpp -o CMakeFiles/MyGame.dir/src/engine/GraphicsEngine.cpp.s
 
 CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.o: CMakeFiles/MyGame.dir/flags.make
-CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.o: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/PhysicsEngine.cpp
+CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.o: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/PhysicsEngine.cpp
 CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.o: CMakeFiles/MyGame.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.o -c /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/PhysicsEngine.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.o -c /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/PhysicsEngine.cpp
 
 CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/PhysicsEngine.cpp > CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/PhysicsEngine.cpp > CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.i
 
 CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/PhysicsEngine.cpp -o CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/PhysicsEngine.cpp -o CMakeFiles/MyGame.dir/src/engine/PhysicsEngine.cpp.s
 
 CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.o: CMakeFiles/MyGame.dir/flags.make
-CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.o: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/ResourceManager.cpp
+CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.o: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/ResourceManager.cpp
 CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.o: CMakeFiles/MyGame.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.o -c /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/ResourceManager.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.o -c /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/ResourceManager.cpp
 
 CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/ResourceManager.cpp > CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/ResourceManager.cpp > CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.i
 
 CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/ResourceManager.cpp -o CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/ResourceManager.cpp -o CMakeFiles/MyGame.dir/src/engine/ResourceManager.cpp.s
 
 CMakeFiles/MyGame.dir/src/engine/Timer.cpp.o: CMakeFiles/MyGame.dir/flags.make
-CMakeFiles/MyGame.dir/src/engine/Timer.cpp.o: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/Timer.cpp
+CMakeFiles/MyGame.dir/src/engine/Timer.cpp.o: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/Timer.cpp
 CMakeFiles/MyGame.dir/src/engine/Timer.cpp.o: CMakeFiles/MyGame.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/MyGame.dir/src/engine/Timer.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/Timer.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/Timer.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/Timer.cpp.o -c /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/Timer.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/MyGame.dir/src/engine/Timer.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/Timer.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/Timer.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/Timer.cpp.o -c /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/Timer.cpp
 
 CMakeFiles/MyGame.dir/src/engine/Timer.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyGame.dir/src/engine/Timer.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/Timer.cpp > CMakeFiles/MyGame.dir/src/engine/Timer.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/Timer.cpp > CMakeFiles/MyGame.dir/src/engine/Timer.cpp.i
 
 CMakeFiles/MyGame.dir/src/engine/Timer.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyGame.dir/src/engine/Timer.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/Timer.cpp -o CMakeFiles/MyGame.dir/src/engine/Timer.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/Timer.cpp -o CMakeFiles/MyGame.dir/src/engine/Timer.cpp.s
 
 CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.o: CMakeFiles/MyGame.dir/flags.make
-CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.o: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/XCube2d.cpp
+CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.o: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/XCube2d.cpp
 CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.o: CMakeFiles/MyGame.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.o -c /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/XCube2d.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.o -c /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/XCube2d.cpp
 
 CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/XCube2d.cpp > CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/XCube2d.cpp > CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.i
 
 CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/XCube2d.cpp -o CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/XCube2d.cpp -o CMakeFiles/MyGame.dir/src/engine/XCube2d.cpp.s
 
 CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.o: CMakeFiles/MyGame.dir/flags.make
-CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.o: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/InputManager.cpp
+CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.o: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/InputManager.cpp
 CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.o: CMakeFiles/MyGame.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.o -c /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/InputManager.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.o -c /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/InputManager.cpp
 
 CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/InputManager.cpp > CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/InputManager.cpp > CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.i
 
 CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/InputManager.cpp -o CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/InputManager.cpp -o CMakeFiles/MyGame.dir/src/engine/custom/InputManager.cpp.s
 
 CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o: CMakeFiles/MyGame.dir/flags.make
-CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.cpp
+CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.cpp
 CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o: CMakeFiles/MyGame.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o -c /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o -c /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.cpp
 
 CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.cpp > CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.cpp > CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.i
 
 CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.cpp -o CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.cpp -o CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.s
 
 CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o: CMakeFiles/MyGame.dir/flags.make
-CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.cpp
+CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.cpp
 CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o: CMakeFiles/MyGame.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o -c /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o -MF CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o.d -o CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o -c /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.cpp
 
 CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.cpp > CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.cpp > CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.i
 
 CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.cpp -o CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.cpp -o CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.s
 
 # Object files for target MyGame
 MyGame_OBJECTS = \
@@ -294,9 +294,9 @@ MyGame: CMakeFiles/MyGame.dir/compiler_depend.ts
 MyGame: /usr/lib64/libSDL3_image.so.0.4.8
 MyGame: /usr/lib64/libSDL3_mixer.so.0.2.4
 MyGame: /usr/lib64/libSDL3_ttf.so.0.2.2
-MyGame: /usr/lib64/libSDL3.so.0.4.18
+MyGame: /usr/lib64/libSDL3.so.0.4.20
 MyGame: CMakeFiles/MyGame.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Linking CXX executable MyGame"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Linking CXX executable MyGame"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/MyGame.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -308,6 +308,6 @@ CMakeFiles/MyGame.dir/clean:
 .PHONY : CMakeFiles/MyGame.dir/clean
 
 CMakeFiles/MyGame.dir/depend:
-	cd /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles/MyGame.dir/DependInfo.cmake "--color=$(COLOR)" MyGame
+	cd /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles/MyGame.dir/DependInfo.cmake "--color=$(COLOR)" MyGame
 .PHONY : CMakeFiles/MyGame.dir/depend
 

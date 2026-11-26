@@ -2,6 +2,8 @@
 #include <iostream>
 #include <fstream>
 #include <algorithm>
+#include <format>
+#include <string>
 
 std::vector<std::string> Split(const std::string& s, const std::string& separator)
 {
@@ -66,7 +68,18 @@ InputManager::InputManager()
 
             for(std::string keyString : keyStrings)
             {
-                if(keyString.find("+", 0, keyString.length() - 1) == std::string::npos)
+                bool hasPlus = false;
+
+                for (char c : keyString)
+                {
+                    if(c == '+')
+                    {
+                        hasPlus = true;
+                        break;
+                    }
+                }
+
+                if(!hasPlus)
                 {
                     bindingKeys.push_back({ static_cast<SDL_Scancode>(std::stoi(keyString)) });
                 }
@@ -78,7 +91,7 @@ InputManager::InputManager()
 
                     for(std::string key : comboSplit)
                     {
-                        comboKeys.push_back(static_cast<SDL_Scancode>(std::stoi(keyString)));
+                        comboKeys.push_back(static_cast<SDL_Scancode>(std::stoi(key)));
                     }
 
                     bindingKeys.push_back(comboKeys);
@@ -121,6 +134,94 @@ bool InputManager::wasKeyPressed(SDL_Scancode key)
 bool InputManager::wasKeyRelased(SDL_Scancode key)
 {
     return lastKeys[key] && !currentKeys[key];
+}
+
+bool InputManager::updateKeyBinding(const std::string &catName, const std::string &bindName, const std::string comboString, int index)
+{
+    KeyBindingCategory &cat = categories.at(catName);
+
+    KeyBinding &binding = cat.KeyBingings.at(bindName);
+
+    std::vector<SDL_Scancode> &indexCombo = binding.Keys[index];
+    
+    indexCombo.clear();
+
+    bool hasPlus = false;
+
+    for (char c : comboString)
+    {
+        if(c == '+')
+        {
+            hasPlus = true;
+            break;
+        }
+    }
+
+    if(!hasPlus)
+    {
+        indexCombo.push_back({ static_cast<SDL_Scancode>(std::stoi(comboString)) });
+    }
+    else
+    {
+        std::vector<std::string> comboSplit = Split(comboString, "+");
+
+        std::vector<SDL_Scancode> comboKeys; 
+
+        for(std::string key : comboSplit)
+        {
+            comboKeys.push_back(static_cast<SDL_Scancode>(std::stoi(key)));
+        }
+
+        indexCombo = comboKeys;
+    }
+
+    return true;
+}
+
+void InputManager::SaveChangesToFile()
+{
+    std::string exportString = "";
+
+    for(auto& cat : categories)
+    {
+        //exportString += std::format("[{}]\n", cat.first);
+        exportString += "[" + cat.first + "]\n";
+
+        for(auto& bindings : cat.second.KeyBingings)
+        {
+            exportString += bindings.first + "=";
+
+            int index = 0;
+            for(auto& keys : bindings.second.Keys)
+            {
+                for (size_t i = 0; i < keys.size(); i++)
+                {
+                    if(i == keys.size() -1)
+                    {
+                        //exportString += std::format("{}", keys[i]);
+                        exportString += keys[i];
+                    }
+                    else
+                    {
+                        //exportString += std::format("{}+", keys[i]);
+                        exportString += keys[i] + "+";
+                    }
+                }
+                
+                if(index != bindings.second.Keys.size() -1)
+                {
+                    exportString += ",";
+                }
+
+                index++;
+            }
+        }
+
+        exportString += "\n";
+    }
+
+    printf(exportString.c_str());
+    
 }
 
 KeyBindingCategory& InputManager::getKeyBindingCategories(const std::string& catName)

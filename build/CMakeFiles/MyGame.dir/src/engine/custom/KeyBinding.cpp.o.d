@@ -1,7 +1,7 @@
 CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o: \
- /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.cpp \
+ /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.cpp \
  /usr/include/stdc-predef.h \
- /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.h \
+ /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.h \
  /usr/include/SDL3/SDL.h /usr/include/SDL3/SDL_stdinc.h \
  /usr/include/SDL3/SDL_platform_defines.h \
  /usr/lib/gcc/x86_64-redhat-linux/16/include/stdarg.h \
@@ -93,8 +93,8 @@ CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o: \
  /usr/include/c++/16/bits/hash_bytes.h \
  /usr/include/c++/16/bits/range_access.h \
  /usr/include/c++/16/bits/erase_if.h /usr/include/c++/16/bits/vector.tcc \
- /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/InputManager.h \
- /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/../EngineCommon.h \
+ /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/InputManager.h \
+ /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/../EngineCommon.h \
  /usr/include/c++/16/exception /usr/include/c++/16/bits/exception_ptr.h \
  /usr/include/c++/16/bits/cxxabi_init_exception.h \
  /usr/include/c++/16/typeinfo /usr/include/c++/16/bits/nested_exception.h \
@@ -180,4 +180,4 @@ CMakeFiles/MyGame.dir/src/engine/custom/KeyBinding.cpp.o: \
  /usr/include/c++/16/bits/invoke.h \
  /usr/include/c++/16/ext/aligned_buffer.h \
  /usr/include/c++/16/bits/enable_special_members.h \
- /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.h
+ /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.h

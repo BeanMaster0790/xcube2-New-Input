@@ -1,4 +1,4 @@
-# Install script for directory: /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input
+# Install script for directory: /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -45,7 +45,7 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/install_local_manifest.txt"
+  file(WRITE "/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -61,6 +61,6 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

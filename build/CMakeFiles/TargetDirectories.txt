@@ -1,3 +1,3 @@
-/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles/MyGame.dir
-/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles/edit_cache.dir
-/mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles/rebuild_cache.dir
+/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles/MyGame.dir
+/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles/edit_cache.dir
+/home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/build/CMakeFiles/rebuild_cache.dir

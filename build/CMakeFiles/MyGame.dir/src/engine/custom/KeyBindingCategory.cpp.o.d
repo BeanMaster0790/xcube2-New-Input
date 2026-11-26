@@ -1,7 +1,7 @@
 CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o: \
- /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.cpp \
+ /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.cpp \
  /usr/include/stdc-predef.h \
- /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.h \
+ /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBindingCategory.h \
  /usr/include/c++/16/string /usr/include/c++/16/bits/requires_hosted.h \
  /usr/include/c++/16/x86_64-redhat-linux/bits/c++config.h \
  /usr/include/bits/wordsize.h \
@@ -99,7 +99,7 @@ CMakeFiles/MyGame.dir/src/engine/custom/KeyBindingCategory.cpp.o: \
  /usr/include/c++/16/bits/invoke.h \
  /usr/include/c++/16/ext/aligned_buffer.h \
  /usr/include/c++/16/bits/enable_special_members.h \
- /mnt/Main/PersonalFiles/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.h \
+ /home/ryan/RemoteDocuments/BeanDrive/UniProjects/Year2/CPP/XCube/xcube2-New-Input/src/engine/custom/KeyBinding.h \
  /usr/include/SDL3/SDL.h /usr/include/SDL3/SDL_stdinc.h \
  /usr/include/SDL3/SDL_platform_defines.h /usr/include/string.h \
  /usr/include/strings.h \

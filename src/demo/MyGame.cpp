@@ -13,6 +13,10 @@ MyGame::MyGame() : AbstractGame(), score(0), lives(3), numKeys(5), gameWon(false
     }
 
 	playerMovement = &input->getKeyBindingCategories("PlayerMovement");
+
+	input->updateKeyBinding("PlayerMovement", "MoveLeft", "4+13", 0);
+
+	input->SaveChangesToFile();
 }
 
 MyGame::~MyGame() {
