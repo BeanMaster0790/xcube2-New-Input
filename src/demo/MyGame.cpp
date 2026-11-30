@@ -16,6 +16,9 @@ MyGame::MyGame() : AbstractGame(), score(0), lives(3), numKeys(5), gameWon(false
 
 	input->updateKeyBinding("PlayerMovement", "MoveLeft", "4+13", 0);
 
+	printf((*playerMovement)["MoveLeft"].GetReadableBinding(0).c_str());
+	printf("\n");
+
 	input->SaveChangesToFile();
 }
 

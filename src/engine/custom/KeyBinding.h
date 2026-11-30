@@ -3,6 +3,7 @@
 
 #include <SDL3/SDL.h>
 #include <vector>
+#include <string>
 
 class InputManager;
 
@@ -23,6 +24,8 @@ private:
     bool isHeld();
     bool wasPressed();
     bool wasReleased();
+
+    std::string GetReadableBinding(int index);
 };
 
 #endif

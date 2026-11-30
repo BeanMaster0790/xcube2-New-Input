@@ -13,7 +13,7 @@ private:
     InputManager* input = nullptr;
     
     public:
-    std::unordered_map<std::string, KeyBinding> KeyBingings;
+    std::unordered_map<std::string, KeyBinding> KeyBindings;
     
     KeyBindingCategory(InputManager* inputManager);
 

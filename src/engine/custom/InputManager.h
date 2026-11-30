@@ -24,7 +24,7 @@ public:
 
     bool isKeyHeld(SDL_Scancode key);
     bool wasKeyPressed(SDL_Scancode key);
-    bool wasKeyRelased(SDL_Scancode key);
+    bool wasKeyReleased(SDL_Scancode key);
 
     bool updateKeyBinding(const std::string &catName, const std::string &bindName, const std::string comboString, int index);
 

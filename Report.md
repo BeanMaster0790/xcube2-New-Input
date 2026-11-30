@@ -5,9 +5,9 @@ A modular file based input system to remove hard-coded inputs
 When looking at the default input handling of the Xcube engine there are a few things that makes its input system not ideal for every game the engine is equipped for in its other systems. Whether that be the input system being hidden in a class that doesn’t say its for input for example “EventEngine”, the options for keys being hard coded with a comment explicitly stating “We don’t care about the others”, Or that keys can only be held and not pressed or released. The enhanced input system aims to solve these issues by implementing the following:
 
 
-A modular “Key-binding” struct system that allows for a more human readable approach to checking for whether a key is pressed/held/released. By putting keybinds into their own struct this allows for multiple keys to be assosiated with the same action. This removes having to check the "W" key state and the "Up Arrow" key state separetly and instead merges them into the one line of code seen above. 
+A modular “Key-binding” struct system that allows for a more human readable approach to checking for whether a key is pressed/held/released. By putting keybinds into their own struct this allows for multiple keys to be assosiated with the same action. This removes having to check the "W" key state and the "Up Arrow" key state separetly and instead merges them into the one line of code. 
 
-For example instead of calling the input manager like:
+For example instead of calling the input manager like (code may not represent final result):
 
 ```c++
 1 if(input->isKeyHeld(SDL_SCANCODE_W) || input->isKeyHeld(SDL_SCANCODE_UP)) 
@@ -50,7 +50,7 @@ void InputManager::updateKeys()
 }
 ```
 
-These two arrays allow for some functions to be created that can return sates on keys that are useful for games. These states are if a key is Peessed, Held, or released.
+These two arrays allow for some functions to be created that can return sates on keys that are useful for games. These states are if a key is Pressed, Held, or released.
 
 ```c++
 bool InputManager::isKeyHeld(SDL_Scancode key)
@@ -61,13 +61,13 @@ bool InputManager::isKeyHeld(SDL_Scancode key)
 
 bool InputManager::wasKeyPressed(SDL_Scancode key)
 {
-   //To make sure we only return true once, we make sure they key wasnt held last frame but is held this frame.
+   //To make sure we only return true once, we make sure the key wasnt held last frame but is held this frame.
     return !lastKeys[key] && currentKeys[key];
 }
 
 bool InputManager::wasKeyRelased(SDL_Scancode key)
 {
-   //To make sure we only return true once, we make sure they key was held last frame but isn't held this frame.
+   //To make sure we only return true once, we make sure the key was held last frame but isn't held this frame.
     return lastKeys[key] && !currentKeys[key];
 }
 ```

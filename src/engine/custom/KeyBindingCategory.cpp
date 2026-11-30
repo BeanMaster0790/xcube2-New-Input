@@ -7,5 +7,5 @@ KeyBindingCategory::KeyBindingCategory(InputManager* inputManager)
 
 KeyBinding& KeyBindingCategory::operator[](const std::string& bindingName)
 {
-    return KeyBingings.at(bindingName);
+    return KeyBindings.at(bindingName);
 }
